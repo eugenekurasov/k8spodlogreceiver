@@ -10,11 +10,11 @@ GOTESTFLAGS ?=
 # `renovate:` comments are what keeps them current.
 
 # renovate: datasource=go depName=go.opentelemetry.io/collector/cmd/builder
-OCB_VERSION ?= v0.166.0
+OCB_VERSION ?= v0.167.0
 # renovate: datasource=go depName=go.opentelemetry.io/collector/cmd/mdatagen
-MDATAGEN_VERSION ?= v0.166.0
+MDATAGEN_VERSION ?= v0.167.0
 # renovate: datasource=go depName=github.com/golangci/golangci-lint/v2
-GOLANGCI_LINT_VERSION ?= v2.15.0
+GOLANGCI_LINT_VERSION ?= v2.16.0
 # renovate: datasource=go depName=github.com/google/addlicense
 ADDLICENSE_VERSION ?= v1.2.0
 

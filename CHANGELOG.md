@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.11](https://github.com/eugenekurasov/k8spodlogreceiver/compare/v0.2.10...v0.2.11) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** update all dependencies to v0.38.0 ([#74](https://github.com/eugenekurasov/k8spodlogreceiver/issues/74)) ([02c0d08](https://github.com/eugenekurasov/k8spodlogreceiver/commit/02c0d088a4b3b82e40fa27f93bc70f1e6f3b7349))
+
 ## [0.2.10](https://github.com/eugenekurasov/k8spodlogreceiver/compare/v0.2.9...v0.2.10) (2026-12-15)
 
 

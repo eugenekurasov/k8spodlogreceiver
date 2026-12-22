@@ -27,7 +27,7 @@ jobs:
         with:
           go-version-file: go.mod
 
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10.0.0
         with:
           # Kept in step with GOLANGCI_LINT_VERSION in the Makefile, so
           # `make lint` and this job report the same findings.
